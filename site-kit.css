@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Reem+Kufi:wght@500;700&display=swap');
+/* Doha Info Tech · Insights site kit styles (watermark, search, social, article nav) */
+
+/* ---------- watermark branding ---------- */
+.dk-wm{position:fixed;inset:0;z-index:40;pointer-events:none;opacity:.038;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='260' viewBox='0 0 420 260'%3E%3Cg transform='rotate(-24 210 130)' fill='%23708ab8' font-family='Georgia,serif' font-weight='700' text-anchor='middle'%3E%3Ctext x='210' y='118' font-size='30' letter-spacing='4'%3EDOHA INFO TECH%3C/text%3E%3Ctext x='210' y='152' font-size='20' font-family='Arial'%3E%D8%AF%D9%88%D8%AD%D8%A9 %D8%A5%D9%86%D9%81%D9%88%D8%AA%D9%83%3C/text%3E%3C/g%3E%3C/svg%3E");
+  background-size:420px 260px}
+.dk-pwm{position:absolute;z-index:5;inset-inline-end:12px;bottom:10px;padding:4px 10px;border-radius:99px;
+  font:800 10.5px/1.2 Manrope,sans-serif;letter-spacing:.08em;color:#fff;background:rgba(6,18,48,.42);
+  border:1px solid rgba(255,255,255,.28);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);pointer-events:none;text-transform:uppercase}
+.cabbg .dk-pwm{bottom:auto;top:86px}
+.jst .dk-pwm{bottom:22px;z-index:6}
+
+/* ---------- island additions ---------- */
+.dk-sbtn{flex:none;display:grid;place-items:center;width:34px;height:34px;margin-inline-end:6px;border-radius:50%;border:1px solid rgba(227,211,173,.45);
+  background:rgba(255,255,255,.06);color:#e3d3ad;cursor:pointer;transition:.3s cubic-bezier(.34,1.45,.5,1)}
+.dk-sbtn svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.dk-sbtn:hover{background:#e3d3ad;color:#0a1f44;transform:scale(1.08)}
+.isl .ig a.dk-main{background:linear-gradient(135deg,rgba(184,151,90,.35),rgba(184,151,90,.12));border-color:rgba(227,211,173,.6)!important}
+
+/* ---------- search ---------- */
+.dk-lock{overflow:hidden}
+.dk-search{position:fixed;inset:0;z-index:200;display:flex;justify-content:center;align-items:flex-start;padding:12vh 16px 16px;
+  background:rgba(4,12,32,.62);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);animation:dkf .25s ease}
+.dk-search[hidden]{display:none}
+@keyframes dkf{from{opacity:0}}
+.dk-sbox{width:min(640px,100%);background:#fffdf8;border-radius:24px;box-shadow:0 40px 90px -30px #000;overflow:hidden;animation:dkp .35s cubic-bezier(.34,1.45,.5,1)}
+@keyframes dkp{from{transform:translateY(16px) scale(.97);opacity:0}}
+.dk-sin{display:flex;align-items:center;gap:12px;padding:16px 18px;border-bottom:1px solid #e6e1d4}
+.dk-sin svg{width:22px;height:22px;fill:none;stroke:#b8975a;stroke-width:2;stroke-linecap:round;flex:none}
+.dk-sin input{flex:1;border:0;outline:0;background:none;font:600 18px/1.3 Manrope,'IBM Plex Sans Arabic',sans-serif;color:#0d1b34}
+.dk-x{border:1px solid #ddd6c4;background:#f4f0e6;border-radius:8px;padding:4px 9px;font:700 12px Manrope,sans-serif;color:#56627a;cursor:pointer}
+.dk-res{max-height:52vh;overflow:auto;padding:8px}
+.dk-hit{display:flex;align-items:center;gap:14px;padding:10px 12px;border-radius:14px;color:#0d1b34;text-decoration:none}
+.dk-hit img,.dk-hit i{flex:none;width:58px;height:42px;border-radius:10px;object-fit:cover;display:grid;place-items:center;background:#0a1f44;font-style:normal;font-size:20px}
+.dk-hit span{display:grid;gap:2px;min-width:0}
+.dk-hit small{font:800 10.5px Manrope,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#b8975a}
+.dk-hit b{font:700 15.5px/1.3 Fraunces,Georgia,serif}
+.dk-hit em{font-style:normal;font-size:12.5px;color:#56627a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dk-hit.on,.dk-hit:hover{background:#0a1f44;color:#fff}.dk-hit.on em,.dk-hit:hover em{color:#c5cfe4}
+.dk-none{padding:22px;text-align:center;color:#56627a}
+.dk-sfoot{display:flex;justify-content:space-between;gap:10px;padding:10px 18px;border-top:1px solid #e6e1d4;font-size:12px;color:#56627a;background:#f7f3ea}
+.dk-sfoot kbd{border:1px solid #d8d0bd;border-radius:5px;padding:0 6px;background:#fff;font:700 11px Manrope,sans-serif}
+
+/* ---------- social dock ---------- */
+.dk-dock{position:fixed;z-index:70;inset-inline-end:14px;top:50%;translate:0 -50%;display:grid;gap:8px;padding:8px;border-radius:99px;
+  background:rgba(6,18,48,.55);border:1px solid rgba(227,211,173,.35);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 20px 40px -20px #000}
+.dk-dock a{position:relative;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;color:#fff;background:rgba(255,255,255,.08);
+  text-decoration:none;opacity:0;transform:translateX(30px);animation:dkin .6s cubic-bezier(.34,1.45,.5,1) forwards;animation-delay:calc(var(--i)*90ms + .6s);transition:background .3s,transform .3s}
+body.ar .dk-dock a{transform:translateX(-30px)}
+@keyframes dkin{to{opacity:1;transform:none}}
+.dk-dock svg{width:18px;height:18px;fill:currentColor}
+.dk-dock a:hover{background:var(--sc);transform:scale(1.15) rotate(-6deg)}
+.dk-dock a span{position:absolute;inset-inline-end:48px;white-space:nowrap;padding:5px 10px;border-radius:8px;background:var(--sc);color:#fff;font:700 12px Manrope,sans-serif;
+  opacity:0;transform:translateX(8px);pointer-events:none;transition:.25s}
+body.ar .dk-dock a span{transform:translateX(-8px)}
+.dk-dock a:hover span{opacity:1;transform:none}
+@media (max-width:760px){.dk-dock{display:none}}
+
+/* ---------- footer row ---------- */
+.dk-frow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;max-width:1180px;margin:0 auto;padding:22px clamp(18px,4vw,40px);
+  border-top:1px solid rgba(227,211,173,.22)}
+.dk-home,.dk-fsearch{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:99px;border:1px solid rgba(227,211,173,.5);
+  color:#e3d3ad;background:rgba(255,255,255,.04);font:700 14px Manrope,'IBM Plex Sans Arabic',sans-serif;text-decoration:none;cursor:pointer;transition:.3s}
+.dk-home .ic,.dk-fsearch svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2}
+.dk-home:hover,.dk-fsearch:hover{background:#e3d3ad;color:#0a1f44}
+.dk-soc{display:flex;gap:10px;flex-wrap:wrap}
+.dk-soc a{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;color:#fff;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);
+  transition:transform .35s cubic-bezier(.34,1.45,.5,1),background .3s,box-shadow .3s}
+.dk-soc svg{width:20px;height:20px;fill:currentColor}
+.dk-soc a:hover{background:var(--sc);transform:translateY(-5px) rotate(-4deg);box-shadow:0 12px 22px -10px var(--sc)}
+
+/* ---------- previous / next article ---------- */
+.dk-pnbar{background:var(--paper,#f4f6f9);padding:56px 0 20px;position:relative;z-index:2}
+.dk-pnin{max-width:1180px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+.dk-pnh{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.dk-pnh span{font:800 12px Manrope,sans-serif;letter-spacing:.2em;color:#b8975a}
+.dk-pnh a{font-weight:800;color:#6b1b3f;text-decoration:none}
+.dk-png{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.dk-pn{display:flex;align-items:center;gap:16px;padding:14px;border-radius:22px;background:#0a1f44;color:#fff;text-decoration:none;min-height:96px;
+  box-shadow:0 26px 40px -30px #0a1f44;transition:transform .35s cubic-bezier(.34,1.45,.5,1)}
+.dk-pn.n{flex-direction:row-reverse;text-align:end}
+.dk-pn img{width:120px;height:78px;border-radius:14px;object-fit:cover;flex:none}
+.dk-pn small{display:block;color:#e3d3ad;font:800 11px Manrope,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin-bottom:4px}
+.dk-pn b{font:700 18px/1.25 Fraunces,Georgia,serif}
+.dk-pn:hover{transform:translateY(-4px)}
+.dk-all{justify-content:space-between;background:linear-gradient(135deg,#6b1b3f,#40112b)}
+.dk-all span{font-size:26px}
+@media (max-width:760px){.dk-png{grid-template-columns:1fr}.dk-pn img{width:88px;height:62px}}
+@media (prefers-reduced-motion:reduce){.dk-dock a{animation:none;opacity:1;transform:none}}
+
+/* watermark removed */
+.dk-wm,.dk-pwm{display:none!important}
+
+/* ---------- island: room for home + search buttons (fixes cut-off bar) ---------- */
+.isl{--iw:min(94vw,460px)}
+.isl.fly{--iw:min(94vw,470px)}
+.isl.tiny:not(.open),.isl.fly.tiny:not(.open){--iw:min(94vw,440px)}
+.isl.open,.isl.fly.open{--iw:min(94vw,720px)}
+.isl .ib{gap:6px}
+.isl .flt{overflow:hidden;min-width:0}
+.isl .flt .trk{min-width:24px}
+.dk-hbtn{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:1px solid rgba(227,211,173,.45);
+  background:rgba(255,255,255,.06);color:#e3d3ad;text-decoration:none;transition:.3s cubic-bezier(.34,1.45,.5,1)}
+.dk-hbtn svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.dk-hbtn:hover{background:#e3d3ad;color:#0a1f44;transform:scale(1.08)}
+.dk-sbtn{margin-inline-end:2px}
+@media (max-width:520px){.isl .flt{display:none!important}.isl .ilab{display:block!important;flex:1}.isl.tiny:not(.open) .ilab{display:block!important}}
+
+/* ---------- island open menu: never overflow (auto-fit grid) ---------- */
+.isl .ip{min-width:0;max-width:100%;overflow:hidden}
+.isl .ig{grid-template-columns:repeat(auto-fit,minmax(min(100%,175px),1fr))!important;width:100%}
+.isl .ig a{min-width:0;font-size:13.5px}
+.isl .ig a span,.isl .ig a b{min-width:0;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:420px){.isl .ig{grid-template-columns:1fr 1fr!important}.isl .ig a{padding:10px;gap:8px;font-size:13px}}
+
+/* ---------- island calligraphy + premium menu (Nov 2026) ---------- */
+@property --islang{syntax:'<angle>';initial-value:0deg;inherits:false}
+.isl{background:linear-gradient(115deg,rgba(5,15,38,.93) 0%,rgba(16,34,80,.9) 55%,rgba(58,22,48,.88) 100%);border-color:transparent;isolation:isolate}
+.isl::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.3px;pointer-events:none;z-index:3;
+ background:conic-gradient(from var(--islang),rgba(227,211,173,.12) 0deg,#e3d3ad 70deg,rgba(184,151,90,.18) 140deg,rgba(227,211,173,.12) 200deg,#b8975a 290deg,rgba(227,211,173,.12) 360deg);
+ -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);animation:islring 9s linear infinite}
+@keyframes islring{to{--islang:360deg}}
+.isl::after{content:"دوحة إنفوتك";position:absolute;z-index:0;left:50%;top:28px;translate:-50% -52%;font:700 44px/1 'Aref Ruqaa',serif;color:rgba(227,211,173,.13);white-space:nowrap;pointer-events:none;direction:rtl;transition:all .7s var(--spring,cubic-bezier(.34,1.45,.5,1))}
+.isl.open::after{content:"رؤى";font-size:clamp(150px,22vw,230px);top:auto;bottom:-46px;left:auto;right:18px;translate:none;color:rgba(227,211,173,.085)}
+body.ar .isl.open::after{right:auto;left:18px}
+.isl .ib,.isl .ip{position:relative;z-index:1}
+.isl .ib::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.16) 50%,transparent 65%);background-size:250% 100%;background-position:130% 0;animation:islsheen 7s ease-in-out infinite}
+@keyframes islsheen{0%,62%{background-position:130% 0}100%{background-position:-30% 0}}
+.isl .ip::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.09;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23e3d3ad' stroke-width='1'%3E%3Cpath d='M28 6l6.4 15.6L50 28l-15.6 6.4L28 50l-6.4-15.6L6 28l15.6-6.4z'/%3E%3Crect x='16' y='16' width='24' height='24' transform='rotate(45 28 28)'/%3E%3Ccircle cx='28' cy='28' r='4'/%3E%3C/g%3E%3C/svg%3E") 0 0/56px 56px;-webkit-mask:linear-gradient(180deg,#000,transparent 95%);mask:linear-gradient(180deg,#000,transparent 95%)}
+.isl .ig a{background:linear-gradient(135deg,rgba(255,255,255,.075),rgba(255,255,255,.02));border:1px solid rgba(227,211,173,.14);border-radius:18px;padding:10px 12px}
+.isl .ig a .ic{width:34px;height:34px;padding:7px;border-radius:11px;flex:none;background:linear-gradient(135deg,rgba(227,211,173,.24),rgba(184,151,90,.06));border:1px solid rgba(227,211,173,.32);color:var(--gold3,#e3d3ad);transition:transform .4s var(--spring,cubic-bezier(.34,1.45,.5,1)),background .3s}
+.isl .ig a:hover,.isl .ig a.on{background:linear-gradient(135deg,rgba(227,211,173,.22),rgba(184,151,90,.08));border-color:rgba(227,211,173,.6);box-shadow:0 10px 26px -14px rgba(227,211,173,.6)}
+.isl .ig a:hover .ic{transform:rotate(-8deg) scale(1.08);background:linear-gradient(135deg,#e3d3ad,#b8975a);color:#0a1f44}
+.isl .ig a.on .ic{background:linear-gradient(135deg,#e3d3ad,#b8975a);color:#0a1f44}
+.isl .if{border-top:1px solid rgba(227,211,173,.22)}
+.isl .if>span{font-family:'Reem Kufi','IBM Plex Sans Arabic',sans-serif;font-weight:500;letter-spacing:.02em;color:var(--gold3,#e3d3ad)}
+@media (prefers-reduced-motion:reduce){.isl::before,.isl .ib::after{animation:none}}
+@media (max-width:520px){.isl::after{font-size:34px}}
