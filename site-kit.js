@@ -42,6 +42,7 @@
   /* ---------- 2. Pages for search (this site + main website) ---------- */
   var PAGES = [
     { url: "index.html", en: "Insights home", ar: "رؤى", k: "home insights" },
+    { url: "2026.html", en: "Our 2026 in review", ar: "عامنا 2026", k: "2026 year in review recap articles academy newsletters updates" },
     { url: "updates.html", en: "Updates & security alerts", ar: "التحديثات والتنبيهات الأمنية", k: "updates alerts latest new" },
     { url: "events.html", en: "Events", ar: "الفعاليات", k: "events webinar summit" },
     { url: "programs.html", en: "Programs", ar: "البرامج", k: "programs ai readiness training" },
